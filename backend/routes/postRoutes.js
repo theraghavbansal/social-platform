@@ -5,10 +5,6 @@ import upload from "../middleware/uploadMiddleware.js";
 import {
   createPost,
   getPosts,
-} from "../controllers/postController.js";
-import {
-  createPost,
-  getPosts,
   toggleLike,
   addComment
 } from "../controllers/postController.js";
