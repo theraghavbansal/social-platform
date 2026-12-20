@@ -81,6 +81,7 @@ social-platform/
 │   │   ├── authRoutes.js         # /api/auth routes
 │   │   ├── postRoutes.js         # /api/posts routes
 │   │   └── userRoutes.js         # /api/users routes
+│   ├── .env.example              # Backend environment variables template
 │   ├── index.js                  # Express app entry point
 │   └── package.json
 │
@@ -101,6 +102,7 @@ social-platform/
     │   ├── App.jsx               # Route definitions & auth guards
     │   ├── index.css             # Global, auth, composer, and comment styles
     │   └── main.jsx              # React root entry point
+    ├── .env.example              # Frontend environment variables template
     ├── index.html
     ├── package.json
     └── vite.config.js
@@ -149,7 +151,7 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside `backend/` with the following variables:
+Copy `.env.example` to `.env` inside `backend/` (or create `.env` directly) with the following variables:
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
@@ -176,7 +178,7 @@ cd frontend
 npm install
 ```
 
-Create a `.env` file inside `frontend/`:
+Copy `.env.example` to `.env` inside `frontend/` (or create `.env` directly):
 ```env
 VITE_API_URL=http://localhost:5000/api
 ```
