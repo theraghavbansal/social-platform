@@ -6,10 +6,8 @@ A full-stack mini social media web application built for the **3W – Full Stack
 
 ## Live Deployment
 
-> Replace the placeholders below with your deployed URLs before submitting.
-
-- **Frontend (Vercel / Netlify):** `https://<your-frontend-url>`
-- **Backend API (Render):** `https://<your-backend-url>`
+- **Frontend (Vercel):** [social-platform-sable.vercel.app](https://social-platform-sable.vercel.app/)
+- **Backend API (Render):** [social-platform-t1wc.onrender.com](https://social-platform-t1wc.onrender.com/)
 - **Repository:** [github.com/theraghavbansal/social-platform](https://github.com/theraghavbansal/social-platform)
 
 ---
@@ -112,7 +110,7 @@ social-platform/
 
 ## API Reference
 
-Base URL: `http://localhost:5000/api` (or your deployed Render URL + `/api`)
+Base URL: `http://localhost:5000/api` (local) or `https://social-platform-t1wc.onrender.com/api` (production)
 
 | Method | Endpoint | Auth | Description |
 | :--- | :--- | :---: | :--- |
@@ -210,7 +208,7 @@ npm run preview   # Preview production build locally
 2. Set **Root Directory** to `frontend`.
 3. Set **Build Command** to `npm run build` and **Output Directory** to `dist`.
 4. Add the environment variable:
-   - `VITE_API_URL=https://<your-render-backend-url>/api`
+   - `VITE_API_URL=https://social-platform-t1wc.onrender.com/api`
 5. Ensure SPA fallback routing is configured so `/login` and `/signup` resolve to `index.html` on direct page reloads.
 
 ---
